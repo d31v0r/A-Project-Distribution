@@ -5,7 +5,7 @@
       "id": "main",
       "name": "Основная сборка",
       "description": "Тестовая сборка A-Project: Minecraft 1.20.1, Forge 47.4.29 и AppleSkin 2.5.1. Показывает насыщение и восстановление голода.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "minecraft_version": "1.20.1",
       "forge_version": "47.4.29",
       "manifest_url": "https://raw.githubusercontent.com/d31v0r/A-Project-Distribution/main/manifests/main.json",

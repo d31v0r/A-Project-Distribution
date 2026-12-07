@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "builds": [
+    {
+      "id": "main",
+      "name": "Основная сборка",
+      "description": "Базовая серверная сборка A-Project. Пока содержит чистый Minecraft 1.20.1 и Forge без дополнительных модов.",
+      "version": "1.0.0",
+      "minecraft_version": "1.20.1",
+      "forge_version": "47.4.29",
+      "manifest_url": "https://raw.githubusercontent.com/OWNER/A-Project-Distribution/main/manifests/main.json",
+      "recommended": true
+    }
+  ]
+}

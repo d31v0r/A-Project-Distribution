@@ -4,11 +4,11 @@
     {
       "id": "main",
       "name": "Основная сборка",
-      "description": "Базовая серверная сборка A-Project. Пока содержит чистый Minecraft 1.20.1 и Forge без дополнительных модов.",
-      "version": "1.0.0",
+      "description": "Тестовая сборка A-Project: Minecraft 1.20.1, Forge 47.4.29 и AppleSkin 2.5.1. Показывает насыщение и восстановление голода.",
+      "version": "1.0.1",
       "minecraft_version": "1.20.1",
       "forge_version": "47.4.29",
-      "manifest_url": "https://raw.githubusercontent.com/OWNER/A-Project-Distribution/main/manifests/main.json",
+      "manifest_url": "https://raw.githubusercontent.com/d31v0r/A-Project-Distribution/main/manifests/main.json",
       "recommended": true
     }
   ]

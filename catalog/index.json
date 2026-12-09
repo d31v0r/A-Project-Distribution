@@ -2,30 +2,30 @@
   "schema_version": 2,
   "builds": [
     {
-      "id": "main",
-      "name": "main",
-      "description": "",
+      "id": "build3",
+      "name": "Тестовая 1",
+      "description": "Описание тестовой сборки 1",
       "version": "1.0.0",
       "minecraft_version": "1.20.1",
-      "manifest_url": "https://raw.githubusercontent.com/d31v0r/A-Project-Distribution/main/manifests/main.json",
-      "recommended": false,
       "loader": {
         "type": "forge",
         "version": "47.4.29"
-      }
+      },
+      "manifest_url": "https://raw.githubusercontent.com/d31v0r/A-Project-Distribution/main/manifests/build3.json",
+      "recommended": true
     },
     {
-      "id": "technical",
-      "name": "Техническая сборка",
-      "description": "Чистый Minecraft 1.20.1 и Forge 47.4.29 без дополнительных модов. Тест изоляции сборок.",
+      "id": "build2",
+      "name": "Техническая 1",
+      "description": "Описание технической сборки 1",
       "version": "1.0.0",
       "minecraft_version": "1.20.1",
-      "manifest_url": "https://raw.githubusercontent.com/d31v0r/A-Project-Distribution/main/manifests/technical.json",
-      "recommended": false,
       "loader": {
         "type": "forge",
         "version": "47.4.29"
-      }
+      },
+      "manifest_url": "https://raw.githubusercontent.com/d31v0r/A-Project-Distribution/main/manifests/build2.json",
+      "recommended": false
     }
   ]
 }

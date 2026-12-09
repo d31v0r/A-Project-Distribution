@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "source": "Discord",
+  "items": [
+    {
+      "id": "welcome-2026-12",
+      "title": "Новости в лаунчере",
+      "body": "Лента справа теперь подтягивается из Discord через подписанный Distribution. Следите за анонсами сервера здесь и в канале новостей.",
+      "author": "A-Project",
+      "published_at": "2026-12-09T00:00:00Z",
+      "url": null
+    }
+  ]
+}

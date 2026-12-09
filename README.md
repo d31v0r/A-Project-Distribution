@@ -1,58 +1,51 @@
 # A-Project Distribution
 
-Публичный репозиторий метаданных игровых сборок для A-Project Launcher.
+Публичный репозиторий метаданных игровых сборок и новостей для A-Project Launcher.
 
-## Содержимое первого релиза
+## Структура
 
-Сейчас опубликована одна сборка `main`:
-
-- Minecraft 1.20.1
-- Forge 47.4.29
-- Java 17
-- Дополнительные моды пока не включены (`files: []`). Это намеренно: пользователь пока не предоставил утверждённый список модов.
-
-## Публикация
-
-1. Создайте на GitHub публичный репозиторий с именем `A-Project-Distribution`.
-2. Загрузите в его корень `catalog/`, `manifests/` и этот `README.md`.
-3. В `catalog/index.json` замените `OWNER` на имя вашего GitHub-пользователя или организации.
-4. Убедитесь, что файл доступен по адресу:
-
-   `https://raw.githubusercontent.com/OWNER/A-Project-Distribution/main/catalog/index.json`
-
-5. В A-Project Launcher откройте Настройки и вставьте этот URL в поле «URL каталога сборок».
-6. Сохраните настройки и нажмите «Обновить список».
-
-Репозиторий должен быть публичным. Для загрузки каталога и манифеста токены GitHub не нужны.
-
-## Добавление модов
-
-Файлы модов публикуйте как GitHub Release assets или в другом публичном HTTPS-хранилище. Не рекомендуется коммитить большие JAR-файлы непосредственно в Git-репозиторий.
-
-Для каждого файла добавьте запись в `manifests/main.json`, например:
-
-```json
-{
-  "path": "mods/example-mod.jar",
-  "url": "https://github.com/OWNER/A-Project-Distribution/releases/download/main-1.0.1/example-mod.jar",
-  "sha256": "64_символа_SHA256_в_нижнем_регистре"
-}
+```text
+catalog/index.json(.sig)
+news/index.json(.sig)
+manifests/main.json(.sig)
+manifests/technical.json(.sig)
 ```
 
-После изменения содержимого сборки увеличьте её `version` одинаково в `catalog/index.json` и `manifests/main.json`.
-
-Хэш можно получить в PowerShell:
+Все JSON обязательны с соседним Ed25519 `.sig`. Подпись делается из репозитория лаунчера:
 
 ```powershell
-(Get-FileHash .\example-mod.jar -Algorithm SHA256).Hash.ToLower()
+.\tools\sign-distribution.ps1 -DistributionPath D:\Github\A-Project-Distribution
 ```
 
-После добавления модов синхронизация лаунчера скачает отсутствующие/изменённые файлы и проверит SHA-256. Удалять вручную пользовательские файлы не нужно: лаунчер управляет только путями, указанными в манифесте и своей локальной базе учёта.
+Публичный ключ встраивается в лаунчер через `APROJECT_DISTRIBUTION_PUBLIC_KEY`. Private key в этот репозиторий не класть.
+
+## URL
+
+- Каталог: `https://raw.githubusercontent.com/d31v0r/A-Project-Distribution/main/catalog/index.json`
+- Новости: `https://raw.githubusercontent.com/d31v0r/A-Project-Distribution/main/news/index.json`
+
+## Новости из Discord
+
+```powershell
+$env:DISCORD_BOT_TOKEN = '...'
+.\tools\sync-discord-news.ps1 -DistributionPath D:\Github\A-Project-Distribution -ChannelId <id> -GuildId <id> -Sign
+```
+
+Коммитьте `news/index.json` вместе с `news/index.json.sig`. Bot token только в env/CI secret.
+
+## Сборки
+
+Сейчас в каталоге профили `main` и `technical` (Minecraft 1.20.1 / Forge 47.4.29 / Java 17). Файлы модов — через HTTPS Release assets; в манифесте путь, url и SHA-256.
+
+```powershell
+(Get-FileHash .\file.jar -Algorithm SHA256).Hash.ToLower()
+```
+
+После правок JSON — снова `sign-distribution.ps1`, затем commit JSON+.sig одним коммитом.
 
 ## Безопасность
 
-- Не добавляйте GitHub PAT, пароли или приватные ключи в этот репозиторий.
-- Все URL файлов должны использовать HTTPS.
-- Контрольная сумма должна относиться к точным опубликованным байтам файла.
-- Изменяйте файлы только с аккаунтов доверенных разработчиков.
-- На данный момент SHA-256 проверяет файл относительно манифеста, но сам манифест не подписан отдельным ключом Ed25519.
+- Не добавляйте GitHub PAT, Discord bot token, пароли или private keys.
+- Только HTTPS URL.
+- SHA-256 должен совпадать с точными байтами опубликованного файла.
+- Не пересохраняйте JSON после подписи без повторного sign.

@@ -16,11 +16,6 @@
                       "sha256":  "55bcbee33cae77741b98f5a62a9e2085bf12a76565f0b4d035cab635fd01445c"
                   },
                   {
-                      "path":  "mods/BetterThirdPerson-Forge-1.20-1.9.0.jar",
-                      "url":  "https://cdn.modrinth.com/data/G1s2WpNo/versions/XkYduFuv/BetterThirdPerson-Forge-1.20-1.9.0.jar",
-                      "sha256":  "e8b575996cc5ff40e010161cca8923b8367ce210999da7f00487d4ce0de63755"
-                  },
-                  {
                       "path":  "mods/mezz_config-1.20.1-forge-0.7.3.jar",
                       "url":  "https://cdn.modrinth.com/data/7tEfOcA7/versions/eqVRAF1i/mezz_config-1.20.1-forge-0.7.3.jar",
                       "sha256":  "eb9219a034f5d025fba5ab5041a3762392cbaa1289ff7ee09a7d9e98425db940"

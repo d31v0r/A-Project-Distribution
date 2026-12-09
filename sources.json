@@ -11,6 +11,12 @@
     "version_id": "XkYduFuv",
     "filename": "BetterThirdPerson-Forge-1.20-1.9.0.jar"
   },
+  "build3::mods/mezz_config-1.20.1-forge-0.7.3.jar": {
+    "kind": "modrinth",
+    "project_id": "7tEfOcA7",
+    "version_id": "eqVRAF1i",
+    "filename": "mezz_config-1.20.1-forge-0.7.3.jar"
+  },
   "build2::mods/BetterF3-7.0.2-Forge-1.20.1.jar": {
     "kind": "modrinth",
     "project_id": "8shC1gFX",

@@ -19,6 +19,11 @@
                       "path":  "mods/mezz_config-1.20.1-forge-0.7.3.jar",
                       "url":  "https://cdn.modrinth.com/data/7tEfOcA7/versions/eqVRAF1i/mezz_config-1.20.1-forge-0.7.3.jar",
                       "sha256":  "eb9219a034f5d025fba5ab5041a3762392cbaa1289ff7ee09a7d9e98425db940"
+                  },
+                  {
+                      "path":  "mods/appleskin-forge-mc1.20.1-2.5.1.jar",
+                      "url":  "https://cdn.modrinth.com/data/EsAfCjCV/versions/XdXDExVF/appleskin-forge-mc1.20.1-2.5.1.jar",
+                      "sha256":  "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426"
                   }
               ]
 }

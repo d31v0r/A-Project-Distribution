@@ -1,0 +1,19 @@
+{
+    "schema_version":  1,
+    "id":  "build2",
+    "name":  "Техническая 1",
+    "version":  "1.0.0",
+    "minecraft_version":  "1.20.1",
+    "loader":  {
+                   "type":  "forge",
+                   "version":  "47.4.29"
+               },
+    "java_major":  17,
+    "files":  [
+                  {
+                      "path":  "mods/BetterF3-7.0.2-Forge-1.20.1.jar",
+                      "url":  "https://cdn.modrinth.com/data/8shC1gFX/versions/xo6HmgWj/BetterF3-7.0.2-Forge-1.20.1.jar",
+                      "sha256":  "e46ced73bdf78a59573a7188cfbe7256353f21a67eef752dc39b5e5816fc61c0"
+                  }
+              ]
+}

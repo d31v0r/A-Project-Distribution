@@ -1,0 +1,140 @@
+{
+  "try1::mods/alexsmobs-1.22.9.jar": {
+    "kind": "modrinth",
+    "project_id": "2cMuAZAp",
+    "version_id": "XoIASRVU",
+    "filename": "alexsmobs-1.22.9.jar"
+  },
+  "try1::mods/architectury-9.2.14-forge.jar": {
+    "kind": "modrinth",
+    "project_id": "lhGA9TYQ",
+    "version_id": "1MKTLiiG",
+    "filename": "architectury-9.2.14-forge.jar"
+  },
+  "try1::mods/athena-forge-1.20.1-3.1.2.jar": {
+    "kind": "modrinth",
+    "project_id": "b1ZV3DIJ",
+    "version_id": "DULOQFj7",
+    "filename": "athena-forge-1.20.1-3.1.2.jar"
+  },
+  "try1::mods/chipped-forge-1.20.1-3.0.7.jar": {
+    "kind": "modrinth",
+    "project_id": "BAscRYKm",
+    "version_id": "pi3f4er3",
+    "filename": "chipped-forge-1.20.1-3.0.7.jar"
+  },
+  "try1::mods/citadel-2.6.3-1.20.1.jar": {
+    "kind": "modrinth",
+    "project_id": "jJfV67b1",
+    "version_id": "lTAAe4sZ",
+    "filename": "citadel-2.6.3-1.20.1.jar"
+  },
+  "try1::mods/cloth-config-11.1.136-forge.jar": {
+    "kind": "modrinth",
+    "project_id": "9s6osm5g",
+    "version_id": "t8TXrZvZ",
+    "filename": "cloth-config-11.1.136-forge.jar"
+  },
+  "try1::mods/easy_npc_bundle-forge-1.20.1-7.22.2.jar": {
+    "kind": "modrinth",
+    "project_id": "CgGEe1h3",
+    "version_id": "C8ot6jfT",
+    "filename": "easy_npc_bundle-forge-1.20.1-7.22.2.jar"
+  },
+  "try1::mods/easy_npc_config_ui-forge-1.20.1-7.22.2.jar": {
+    "kind": "modrinth",
+    "project_id": "uTGjf7vA",
+    "version_id": "7bJBNdF0",
+    "filename": "easy_npc_config_ui-forge-1.20.1-7.22.2.jar"
+  },
+  "try1::mods/fantasyfurniture-1.20.1-9.0.0.jar": {
+    "kind": "modrinth",
+    "project_id": "A0nfCqYw",
+    "version_id": "o3iXCBa8",
+    "filename": "fantasyfurniture-1.20.1-9.0.0.jar"
+  },
+  "try1::mods/FarmersDelight-1.20.1-1.3.4.jar": {
+    "kind": "modrinth",
+    "project_id": "R2OftAxM",
+    "version_id": "SiIpcZzM",
+    "filename": "FarmersDelight-1.20.1-1.3.4.jar"
+  },
+  "try1::mods/geckolib-forge-1.20.1-4.8.6.jar": {
+    "kind": "modrinth",
+    "project_id": "8BmcQJ2H",
+    "version_id": "l8N3pwg6",
+    "filename": "geckolib-forge-1.20.1-4.8.6.jar"
+  },
+  "try1::mods/kubejs-forge-2001.6.5-build.26.jar": {
+    "kind": "modrinth",
+    "project_id": "umyGl7zF",
+    "version_id": "hVR2xUSr",
+    "filename": "kubejs-forge-2001.6.5-build.26.jar"
+  },
+  "try1::mods/L_Enders_Cataclysm-3.31.jar": {
+    "kind": "modrinth",
+    "project_id": "46KJle7n",
+    "version_id": "C3H0azzB",
+    "filename": "L_Enders_Cataclysm-3.31.jar"
+  },
+  "try1::mods/lionfishapi-3.0.jar": {
+    "kind": "modrinth",
+    "project_id": "FoVacERa",
+    "version_id": "CPftDBcY",
+    "filename": "lionfishapi-3.0.jar"
+  },
+  "try1::mods/pcm-2.4.1-forge-1.20.1.jar": {
+    "kind": "modrinth",
+    "project_id": "9U20piYQ",
+    "version_id": "zBrWHmcY",
+    "filename": "pcm-2.4.1-forge-1.20.1.jar"
+  },
+  "try1::mods/RELDA[1.20.1]+FORGE.jar": {
+    "kind": "modrinth",
+    "project_id": "W2VHS1X7",
+    "version_id": "GfSAurmY",
+    "filename": "RELDA[1.20.1]+FORGE.jar"
+  },
+  "try1::mods/resourcefullib-forge-1.20.1-2.1.29.jar": {
+    "kind": "modrinth",
+    "project_id": "G1hIVOrD",
+    "version_id": "OhsHaCcW",
+    "filename": "resourcefullib-forge-1.20.1-2.1.29.jar"
+  },
+  "try1::mods/rhino-forge-2001.2.3-build.10.jar": {
+    "kind": "modrinth",
+    "project_id": "sk9knFPE",
+    "version_id": "uNALdylI",
+    "filename": "rhino-forge-2001.2.3-build.10.jar"
+  },
+  "try1::mods/TuffBlocks-Forge-1.20-1.20.1_1.2.jar": {
+    "kind": "modrinth",
+    "project_id": "8tjomDGK",
+    "version_id": "bhZUc3dj",
+    "filename": "TuffBlocks-Forge-1.20-1.20.1_1.2.jar"
+  },
+  "try1::mods/worldedit-mod-7.2.15.jar": {
+    "kind": "modrinth",
+    "project_id": "1u6JkXh5",
+    "version_id": "Wrlqaul6",
+    "filename": "worldedit-mod-7.2.15.jar"
+  },
+  "try1::mods/zrikons_furniture_medieval-1.0.2-forge-1.20.1.jar": {
+    "kind": "modrinth",
+    "project_id": "J0T57cOH",
+    "version_id": "DmoXfxbu",
+    "filename": "zrikons_furniture_medieval-1.0.2-forge-1.20.1.jar"
+  },
+  "try1::mods/Heracles-forge-1.20.1-1.1.13.jar": {
+    "kind": "modrinth",
+    "project_id": "lo90fZoB",
+    "version_id": "9ZUSHiZa",
+    "filename": "Heracles-forge-1.20.1-1.1.13.jar"
+  },
+  "build2::mods/BetterF3-7.0.2-Forge-1.20.1.jar": {
+    "kind": "modrinth",
+    "project_id": "",
+    "version_id": "",
+    "filename": "BetterF3-7.0.2-Forge-1.20.1.jar"
+  }
+}

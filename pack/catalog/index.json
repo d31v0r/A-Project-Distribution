@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "builds": [
+    {
+      "id": "try1",
+      "name": "build3",
+      "description": "",
+      "version": "1.0.1",
+      "minecraft_version": "1.20.1",
+      "loader": {
+        "type": "forge",
+        "version": "47.4.29"
+      },
+      "manifest_url": "https://raw.githubusercontent.com/d31v0r/A-Project-Distribution/main/manifests/try1.json",
+      "recommended": false
+    },
+    {
+      "id": "build2",
+      "name": "Техническая 1",
+      "description": "Описание технической сборки 1",
+      "version": "1.0.0",
+      "minecraft_version": "1.20.1",
+      "loader": {
+        "type": "forge",
+        "version": "47.4.29"
+      },
+      "manifest_url": "https://raw.githubusercontent.com/d31v0r/A-Project-Distribution/main/manifests/build2.json",
+      "recommended": false
+    }
+  ]
+}

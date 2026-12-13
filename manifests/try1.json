@@ -119,6 +119,11 @@
                       "path":  "mods/Heracles-forge-1.20.1-1.1.13.jar",
                       "url":  "https://cdn.modrinth.com/data/lo90fZoB/versions/9ZUSHiZa/Heracles-forge-1.20.1-1.1.13.jar",
                       "sha256":  "cd69e0f2619870bd1798792f5d37cb690b6061b29f55c9b7cb50af711b8f3bfb"
+                  },
+                  {
+                      "path":  "mods/easy_npc-forge-1.20.1-7.22.2.jar",
+                      "url":  "https://cdn.modrinth.com/data/Epm6R3P2/versions/rJ6HFKom/easy_npc-forge-1.20.1-7.22.2.jar",
+                      "sha256":  "d4af2b16967799d62f32eed75df70f1fc8baa29e2c6ba29ee3fa486c414f7abd"
                   }
               ]
 }

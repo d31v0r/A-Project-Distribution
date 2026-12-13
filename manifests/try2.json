@@ -81,11 +81,6 @@
                       "sha256":  "d2fdaf7e9bc53fde7da4a86ab17018a3ed6c16fc2d46de5054e5a83e2bef7871"
                   },
                   {
-                      "path":  "mods/pcm-2.4.1-forge-1.20.1.jar",
-                      "url":  "https://cdn.modrinth.com/data/9U20piYQ/versions/zBrWHmcY/pcm-2.4.1-forge-1.20.1.jar",
-                      "sha256":  "6e8ae3f6d390ca8f774f9fcfb3648eeac9240810a1f6e63e1f0db84fc963e262"
-                  },
-                  {
                       "path":  "mods/RELDA[1.20.1]+FORGE.jar",
                       "url":  "https://cdn.modrinth.com/data/W2VHS1X7/versions/GfSAurmY/RELDA%5B1.20.1%5D%2BFORGE.jar",
                       "sha256":  "f026d50cb40155f1b6abf122d2ed7b4f67ded6e0d01a78652f7b9aade0e1bc8e"

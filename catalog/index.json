@@ -2,7 +2,7 @@
   "schema_version": 2,
   "builds": [
     {
-      "id": "try2",
+      "id": "try3",
       "name": "build3",
       "description": "",
       "version": "1.0.1",
@@ -11,7 +11,7 @@
         "type": "forge",
         "version": "47.4.29"
       },
-      "manifest_url": "https://raw.githubusercontent.com/d31v0r/A-Project-Distribution/main/manifests/try2.json",
+      "manifest_url": "https://raw.githubusercontent.com/d31v0r/A-Project-Distribution/main/manifests/try3.json",
       "recommended": false
     },
     {

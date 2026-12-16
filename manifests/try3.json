@@ -144,6 +144,11 @@
                       "path":  "mods/mrfeg_imageframe_mod-2.0.jar",
                       "url":  "https://cdn.modrinth.com/data/umew9N6f/versions/zrQ08c7Y/mrfeg_imageframe_mod-2.0.jar",
                       "sha256":  "e95238108ce74700643a4e55b97358de9c156efb6de3fa1db1d1a86eb2b21b89"
+                  },
+                  {
+                      "path":  "mods/Aquaculture-1.20.1-2.5.7.jar",
+                      "url":  "https://cdn.modrinth.com/data/Vl1uNAuy/versions/wNiFoROs/Aquaculture-1.20.1-2.5.7.jar",
+                      "sha256":  "4c96cf0dd3363a8e15f9ef6b6bfc00ac7d4791e8e9eeebe19b8092c59e800f8f"
                   }
               ]
 }

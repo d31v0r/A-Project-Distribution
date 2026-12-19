@@ -181,11 +181,6 @@
                         "name":  "AP~Legacy_4",
                         "address":  "4.a-project.codexdev.ru",
                         "port":  25565
-                    },
-                    {
-                        "name":  "AP~Legacy_РЕЗЕРВ",
-                        "address":  "31.77.232.254",
-                        "port":  24759
                     }
                 ]
 }

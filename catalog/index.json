@@ -2,7 +2,7 @@
   "schema_version": 2,
   "builds": [
     {
-      "id": "prob2",
+      "id": "prob1",
       "name": "AP~Legacy",
       "description": "НАСЛЕДИЕ А-ПРОДЖЕКТ (a~project Legacy). Каждый член команды и участник проекта оставлял свой след в его истории. И теперь эта история составляется в наследие.",
       "version": "1.0.0",
@@ -11,7 +11,7 @@
         "type": "forge",
         "version": "47.4.29"
       },
-      "manifest_url": "https://raw.githubusercontent.com/d31v0r/A-Project-Distribution/main/manifests/prob2.json",
+      "manifest_url": "https://raw.githubusercontent.com/d31v0r/A-Project-Distribution/main/manifests/prob1.json",
       "recommended": false
     }
   ]

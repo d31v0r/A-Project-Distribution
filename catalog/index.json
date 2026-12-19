@@ -2,29 +2,16 @@
   "schema_version": 2,
   "builds": [
     {
-      "id": "prob1",
-      "name": "Рубрика",
-      "description": "Основанная майнкрафт рубрика проекта A~project",
-      "version": "1.0.1",
-      "minecraft_version": "1.20.1",
-      "loader": {
-        "type": "forge",
-        "version": "47.4.29"
-      },
-      "manifest_url": "https://raw.githubusercontent.com/d31v0r/A-Project-Distribution/main/manifests/prob1.json",
-      "recommended": false
-    },
-    {
-      "id": "build2",
-      "name": "Техническая 1",
-      "description": "Описание технической сборки 1",
+      "id": "prob2",
+      "name": "AP~Legacy",
+      "description": "НАСЛЕДИЕ А-ПРОДЖЕКТ (a~project Legacy). Каждый член команды и участник проекта оставлял свой след в его истории. И теперь эта история составляется в наследие.",
       "version": "1.0.0",
       "minecraft_version": "1.20.1",
       "loader": {
         "type": "forge",
         "version": "47.4.29"
       },
-      "manifest_url": "https://raw.githubusercontent.com/d31v0r/A-Project-Distribution/main/manifests/build2.json",
+      "manifest_url": "https://raw.githubusercontent.com/d31v0r/A-Project-Distribution/main/manifests/prob2.json",
       "recommended": false
     }
   ]

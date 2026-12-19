@@ -1,0 +1,176 @@
+{
+    "schema_version":  1,
+    "id":  "prob2",
+    "name":  "AP~Legacy",
+    "version":  "1.0.0",
+    "minecraft_version":  "1.20.1",
+    "loader":  {
+                   "type":  "forge",
+                   "version":  "47.4.29"
+               },
+    "java_major":  17,
+    "files":  [
+                  {
+                      "path":  "mods/alexsmobs-1.22.9.jar",
+                      "url":  "https://cdn.modrinth.com/data/2cMuAZAp/versions/XoIASRVU/alexsmobs-1.22.9.jar",
+                      "sha256":  "16bc5bcc19db9029c24f951346ec71098e6f5b0afef96e61894a2e9407aad37c"
+                  },
+                  {
+                      "path":  "mods/architectury-9.2.14-forge.jar",
+                      "url":  "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar",
+                      "sha256":  "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af"
+                  },
+                  {
+                      "path":  "mods/athena-forge-1.20.1-3.1.2.jar",
+                      "url":  "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/DULOQFj7/athena-forge-1.20.1-3.1.2.jar",
+                      "sha256":  "64eec9cffb8847a459536096ac396b135ffb07c7d9d13c6a47d9cd7b251276ab"
+                  },
+                  {
+                      "path":  "mods/chipped-forge-1.20.1-3.0.7.jar",
+                      "url":  "https://cdn.modrinth.com/data/BAscRYKm/versions/pi3f4er3/chipped-forge-1.20.1-3.0.7.jar",
+                      "sha256":  "300e02535342b710fb34409821de9d097b0d8b17f56a57a17d75d05c4c1c5b63"
+                  },
+                  {
+                      "path":  "mods/citadel-2.6.3-1.20.1.jar",
+                      "url":  "https://cdn.modrinth.com/data/jJfV67b1/versions/lTAAe4sZ/citadel-2.6.3-1.20.1.jar",
+                      "sha256":  "56c7ab87348a5292583aac787b6cf11b5193e77f02af1d17ea75a96f8640b3ce"
+                  },
+                  {
+                      "path":  "mods/cloth-config-11.1.136-forge.jar",
+                      "url":  "https://cdn.modrinth.com/data/9s6osm5g/versions/t8TXrZvZ/cloth-config-11.1.136-forge.jar",
+                      "sha256":  "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2"
+                  },
+                  {
+                      "path":  "mods/easy_npc_bundle-forge-1.20.1-7.22.2.jar",
+                      "url":  "https://cdn.modrinth.com/data/CgGEe1h3/versions/C8ot6jfT/easy_npc_bundle-forge-1.20.1-7.22.2.jar",
+                      "sha256":  "258cb8fa040f06efeb8d77e923b7039f7c3748ff60ce835cf355a528753aa4e7"
+                  },
+                  {
+                      "path":  "mods/easy_npc_config_ui-forge-1.20.1-7.22.2.jar",
+                      "url":  "https://cdn.modrinth.com/data/uTGjf7vA/versions/7bJBNdF0/easy_npc_config_ui-forge-1.20.1-7.22.2.jar",
+                      "sha256":  "1adad2590018a91b9d6555d786ed21f39884bb8622d3f82f4e48f4bf5054fb42"
+                  },
+                  {
+                      "path":  "mods/fantasyfurniture-1.20.1-9.0.0.jar",
+                      "url":  "https://cdn.modrinth.com/data/A0nfCqYw/versions/o3iXCBa8/fantasyfurniture-1.20.1-9.0.0.jar",
+                      "sha256":  "11035b688bb1018a7ebfdaa868ffe6ace87e533b678dcf3b689c15f79fe1af2c"
+                  },
+                  {
+                      "path":  "mods/FarmersDelight-1.20.1-1.3.4.jar",
+                      "url":  "https://cdn.modrinth.com/data/R2OftAxM/versions/SiIpcZzM/FarmersDelight-1.20.1-1.3.4.jar",
+                      "sha256":  "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce"
+                  },
+                  {
+                      "path":  "mods/geckolib-forge-1.20.1-4.8.6.jar",
+                      "url":  "https://cdn.modrinth.com/data/8BmcQJ2H/versions/l8N3pwg6/geckolib-forge-1.20.1-4.8.6.jar",
+                      "sha256":  "6a7b96faf47ff6f925a0934795a3a61fca098fb82881f5be5b48bb6e18ab4019"
+                  },
+                  {
+                      "path":  "mods/kubejs-forge-2001.6.5-build.26.jar",
+                      "url":  "https://cdn.modrinth.com/data/umyGl7zF/versions/hVR2xUSr/kubejs-forge-2001.6.5-build.26.jar",
+                      "sha256":  "1769312192fbf9d72f45054ba61130523bfb471b5f480a4bff8c210ec09400bb"
+                  },
+                  {
+                      "path":  "mods/L_Enders_Cataclysm-3.31.jar",
+                      "url":  "https://cdn.modrinth.com/data/46KJle7n/versions/C3H0azzB/L_Enders_Cataclysm-3.31.jar",
+                      "sha256":  "c29dcf940168208517b72f2d9965828b106a6b94cbea55d5001558c69a27b362"
+                  },
+                  {
+                      "path":  "mods/lionfishapi-3.0.jar",
+                      "url":  "https://cdn.modrinth.com/data/FoVacERa/versions/CPftDBcY/lionfishapi-3.0.jar",
+                      "sha256":  "d2fdaf7e9bc53fde7da4a86ab17018a3ed6c16fc2d46de5054e5a83e2bef7871"
+                  },
+                  {
+                      "path":  "mods/RELDA[1.20.1]+FORGE.jar",
+                      "url":  "https://cdn.modrinth.com/data/W2VHS1X7/versions/GfSAurmY/RELDA%5B1.20.1%5D%2BFORGE.jar",
+                      "sha256":  "f026d50cb40155f1b6abf122d2ed7b4f67ded6e0d01a78652f7b9aade0e1bc8e"
+                  },
+                  {
+                      "path":  "mods/resourcefullib-forge-1.20.1-2.1.29.jar",
+                      "url":  "https://cdn.modrinth.com/data/G1hIVOrD/versions/OhsHaCcW/resourcefullib-forge-1.20.1-2.1.29.jar",
+                      "sha256":  "b13afb95231d88e1caea5a045967e0fc291b29020b0d26ad39e6f9e9a551fee8"
+                  },
+                  {
+                      "path":  "mods/rhino-forge-2001.2.3-build.10.jar",
+                      "url":  "https://cdn.modrinth.com/data/sk9knFPE/versions/uNALdylI/rhino-forge-2001.2.3-build.10.jar",
+                      "sha256":  "fed2211429301bf043864183cab9ab8e92d4cc4dbb9e488ce6c75217c54584a6"
+                  },
+                  {
+                      "path":  "mods/TuffBlocks-Forge-1.20-1.20.1_1.2.jar",
+                      "url":  "https://cdn.modrinth.com/data/8tjomDGK/versions/bhZUc3dj/TuffBlocks-Forge-1.20-1.20.1_1.2.jar",
+                      "sha256":  "cc24b4a8b5ce4aa6db9980d5c86b1ea8c8f1c2155613694a39e402fe7ffcbf0e"
+                  },
+                  {
+                      "path":  "mods/worldedit-mod-7.2.15.jar",
+                      "url":  "https://cdn.modrinth.com/data/1u6JkXh5/versions/Wrlqaul6/worldedit-mod-7.2.15.jar",
+                      "sha256":  "17db6b3e94f52d25426684663e1e1846823cbb7907f1c365ac329e5bc7bfaf2c"
+                  },
+                  {
+                      "path":  "mods/zrikons_furniture_medieval-1.0.2-forge-1.20.1.jar",
+                      "url":  "https://cdn.modrinth.com/data/J0T57cOH/versions/DmoXfxbu/zrikons_furniture_medieval-1.0.2-forge-1.20.1.jar",
+                      "sha256":  "7cdc9454b90fc7b2a9a92b072af6544e4bbc71791c02045ade50dfba3c75f7dd"
+                  },
+                  {
+                      "path":  "mods/Heracles-forge-1.20.1-1.1.13.jar",
+                      "url":  "https://cdn.modrinth.com/data/lo90fZoB/versions/9ZUSHiZa/Heracles-forge-1.20.1-1.1.13.jar",
+                      "sha256":  "cd69e0f2619870bd1798792f5d37cb690b6061b29f55c9b7cb50af711b8f3bfb"
+                  },
+                  {
+                      "path":  "mods/easy_npc-forge-1.20.1-7.22.2.jar",
+                      "url":  "https://cdn.modrinth.com/data/Epm6R3P2/versions/rJ6HFKom/easy_npc-forge-1.20.1-7.22.2.jar",
+                      "sha256":  "d4af2b16967799d62f32eed75df70f1fc8baa29e2c6ba29ee3fa486c414f7abd"
+                  },
+                  {
+                      "path":  "mods/curios-forge-5.14.1+1.20.1.jar",
+                      "url":  "https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar",
+                      "sha256":  "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f"
+                  },
+                  {
+                      "path":  "mods/voicechat-forge-1.20.1-2.6.28.jar",
+                      "url":  "https://cdn.modrinth.com/data/9eGKb6K1/versions/mAMFHnLd/voicechat-forge-1.20.1-2.6.28.jar",
+                      "sha256":  "05ecf5d963fc1e47eda0e9da2eb02e69a8410a2c0266c1248e5c36886d123638"
+                  },
+                  {
+                      "path":  "mods/puffish_skills-0.19.2-1.20-forge.jar",
+                      "url":  "https://cdn.modrinth.com/data/hqQqvaa4/versions/zfbPzmtb/puffish_skills-0.19.2-1.20-forge.jar",
+                      "sha256":  "b5df0b2d3561486076bdfa9318cf143d05b3eab0ccb93a009b396eee1312ca8d"
+                  },
+                  {
+                      "path":  "mods/mrfeg_imageframe_mod-2.0.jar",
+                      "url":  "https://cdn.modrinth.com/data/umew9N6f/versions/zrQ08c7Y/mrfeg_imageframe_mod-2.0.jar",
+                      "sha256":  "e95238108ce74700643a4e55b97358de9c156efb6de3fa1db1d1a86eb2b21b89"
+                  },
+                  {
+                      "path":  "mods/Aquaculture-1.20.1-2.5.7.jar",
+                      "url":  "https://cdn.modrinth.com/data/Vl1uNAuy/versions/wNiFoROs/Aquaculture-1.20.1-2.5.7.jar",
+                      "sha256":  "4c96cf0dd3363a8e15f9ef6b6bfc00ac7d4791e8e9eeebe19b8092c59e800f8f"
+                  },
+                  {
+                      "path":  "mods/embeddium-0.3.31+mc1.20.1.jar",
+                      "url":  "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar",
+                      "sha256":  "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb"
+                  },
+                  {
+                      "path":  "resourcepacks/APRODGECT_All_Professions_1.20.1.zip",
+                      "url":  "https://github.com/d31v0r/A-Project-Distribution/releases/download/prob2-1.0.0/APRODGECT_All_Professions_1.20.1.zip",
+                      "sha256":  "b56e5017261a9325b8cb6614e38c09e7e06bfa265882498f9ebed629caadc104"
+                  }
+              ],
+    "servers":  [
+                    {
+                        "name":  "AP~Legacy",
+                        "address":  "1.a-project.codexdev.ru",
+                        "port":  25565
+                    },
+                    {
+                        "name":  "AP~Legacy_2",
+                        "address":  "2.a-project.codexdev.ru",
+                        "port":  25565
+                    },
+                    {
+                        "name":  "AP~Legacy_3",
+                        "address":  "4.a-project.codexdev.ru",
+                        "port":  25565
+                    }
+                ]
+}

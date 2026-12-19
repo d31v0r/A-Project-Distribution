@@ -154,6 +154,11 @@
                       "path":  "resourcepacks/APRODGECT_All_Professions_1.20.1.zip",
                       "url":  "https://github.com/d31v0r/A-Project-Distribution/releases/download/prob1-1.0.0/APRODGECT_All_Professions_1.20.1.zip",
                       "sha256":  "b56e5017261a9325b8cb6614e38c09e7e06bfa265882498f9ebed629caadc104"
+                  },
+                  {
+                      "path":  "mods/oculus-mc1.20.1-1.8.0.jar",
+                      "url":  "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar",
+                      "sha256":  "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef"
                   }
               ],
     "servers":  [
@@ -176,6 +181,11 @@
                         "name":  "AP~Legacy_4",
                         "address":  "4.a-project.codexdev.ru",
                         "port":  25565
+                    },
+                    {
+                        "name":  "AP~Legacy_РЕЗЕРВ",
+                        "address":  "31.77.232.254",
+                        "port":  24759
                     }
                 ]
 }

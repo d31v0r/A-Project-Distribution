@@ -169,6 +169,11 @@
                     },
                     {
                         "name":  "AP~Legacy_3",
+                        "address":  "3.a-project.codexdev.ru",
+                        "port":  24759
+                    },
+                    {
+                        "name":  "AP~Legacy_4",
                         "address":  "4.a-project.codexdev.ru",
                         "port":  25565
                     }
